@@ -1,12 +1,26 @@
 # Etsy 2026 Schedule C Bookkeeping & Offsite Ads Profit-Bleed Kit (MIT)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![MCP Server](https://img.shields.io/badge/MCP-Streamable%20HTTP-blue.svg)](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp)
+[![Apify Store](https://img.shields.io/badge/Apify%20Store-Try%20Pre--Filled%20Demo-00A88F.svg)](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp)
+[![Pricing](https://img.shields.io/badge/Pricing-%240.01%E2%80%93%240.015%2Fcall%20PPE-orange.svg)](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp)
+
 Deterministic **sample Etsy CSVs**, **IRS Schedule C mapping cheatsheet**, and a **zero-dependency local Offsite Ads (12% / 15%) profit-bleed calculator** for Etsy sellers, ecommerce bookkeepers, and AI tax agents (Claude Desktop, Cursor, n8n).
 
-> Need to reconcile full **Etsy Monthly Statement CSVs** (up to 2,500 rows), deduplicate overlapping exports, isolate pass-through Marketplace Facilitator sales tax, and export **QuickBooks Online / Xero / Wave / IRS Schedule C** CSVs automatically?
-> Use the hosted Pay-Per-Event Apify Cloud Actor & Streamable HTTP MCP Server:
+> **1-Click Pre-Filled Cloud Tryout (Zero Setup):** Open **[Etsy CSV & Schedule C Reconciler MCP on Apify Store](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp)** and hit **Start** — a pre-filled Etsy Monthly Statement CSV runs end-to-end Schedule C reconciliation, duplicate removal, and pass-through sales tax isolation in ~3 seconds.
 >
 > - **Apify Store**: https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp
 > - **Streamable HTTP MCP Endpoint**: `https://jintao--etsy-csv-schedule-c-reconciler-mcp.apify.actor/mcp`
+
+## Free Local MIT Kit vs. Hosted Apify Cloud MCP (Pricing Comparison)
+
+| Capability | Free Local MIT Kit (This Repo) | Hosted Apify Cloud MCP (Pay-Per-Event) |
+| :--- | :---: | :---: |
+| **Sample Etsy CSVs + Schedule C Cheatsheet** | Included (MIT) | Built-in Pre-Filled Demo |
+| **Single-Item 12%/15% Offsite Ads Break-Even CLI** | Included (`quick_offsite_ads_check.py`) | **Full Statement & Multi-SKU Bleed Audit (`$0.01/call`)** |
+| **Full Statement Reconciliation (Up to 2,500 Rows + Dedup)** | — | **Automated (`$0.015/run`)** |
+| **CWE-1236-Safe QuickBooks / Xero / Wave / Schedule C Exports** | — | **Automated (`$0.01/export`)** |
+| **Monthly Subscription Fee** | `$0` | **`$0/mo` (Strict Pay-Per-Event; invalid inputs never charged)** |
 
 ---
 
@@ -94,6 +108,12 @@ For full multi-month statement deduplication, CWE-1236 formula-safe exports (**Q
 - **Tools**: `reconcile_etsy_statement_csv`, `audit_etsy_offsite_ads_bleed`, `convert_etsy_to_bookkeeping_csv`
 
 ---
+
+## Companion 2026–2027 Ecommerce Tax & Automation MCP Suite (All Pay-Per-Event Active)
+
+- **Stripe & Shopify 2026 Form 1099-K & Payout Fee Reconciler MCP**: [Apify Store](https://apify.com/jintao/stripe-shopify-1099k-reconciler-mcp) | [MIT Starter Kit](https://github.com/jintao818/stripe-shopify-1099k-2026-kit)
+- **US SaaS Sales Tax Nexus & 2027 CA SB 122 MCP**: [Apify Store](https://apify.com/jintao/us-saas-sales-tax-nexus-mcp) | [MIT Starter Kit](https://github.com/jintao818/us-saas-sales-tax-2027-ca-sb122-kit)
+- **2027 AI API & SaaS Sunset Auditor MCP**: [Apify Store](https://apify.com/jintao/api-sunset-2027-auditor-mcp) | [MIT n8n Templates](https://github.com/jintao818/n8n-2027-api-sunset-auditor)
 
 ## License & Disclaimer
 
