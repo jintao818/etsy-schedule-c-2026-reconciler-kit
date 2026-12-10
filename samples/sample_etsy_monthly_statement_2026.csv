@@ -1,0 +1,13 @@
+Date,Type,Title,Info,Currency,Amount,Fees & Taxes,Net
+"December 01, 2026",Sale,Payment for Order #3849102,Order #3849102,USD,$100.00,-$3.25,$96.75
+"December 01, 2026",Fee,Transaction fee: Handmade Ceramic Mug,Order #3849102,USD,--,-$6.50,-$6.50
+"December 01, 2026",Fee,Listing fee: Handmade Ceramic Mug,Listing #194827361,USD,--,-$0.20,-$0.20
+"December 01, 2026",Marketing,Fee for sale made through Offsite Ads,Order #3849102,USD,--,-$12.00,-$12.00
+"December 01, 2026",Tax,Sales tax paid by buyer,Order #3849102,USD,--,-$8.25,-$8.25
+"December 02, 2026",Shipping,USPS Priority Mail Label,Order #3849102,USD,--,-$5.40,-$5.40
+"December 02, 2026",Sale,Payment for Order #3849102,Order #3849102,USD,$100.00,-$3.25,$96.75
+"December 04, 2026",Sale,Payment for Order #3849218,Order #3849218,USD,$42.00,-$1.51,$40.49
+"December 04, 2026",Fee,Transaction fee: Printable Sales Tax Tracker,Order #3849218,USD,--,-$2.73,-$2.73
+"December 04, 2026",Marketing,Fee for sale made through Offsite Ads,Order #3849218,USD,--,-$6.30,-$6.30
+"December 05, 2026",Refund,Refund for Order #3849218,Order #3849218,USD,-$10.00,--,-$10.00
+"December 07, 2026",Deposit,Sent to your bank account,Deposit #992817,USD,--,--,-$95.00
