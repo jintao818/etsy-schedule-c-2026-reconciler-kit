@@ -12,6 +12,14 @@ Deterministic **sample Etsy CSVs**, **IRS Schedule C mapping cheatsheet**, and a
 > - **Apify Store**: https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp
 > - **Streamable HTTP MCP Endpoint**: `https://jintao--etsy-csv-schedule-c-reconciler-mcp.apify.actor/mcp`
 
+
+## Zero-Config 1-Click Cloud Demo (Pre-Filled Etsy CSV)
+
+| Path | Setup | What Runs Immediately | Cost | Direct Link |
+| :--- | :---: | :--- | :---: | :--- |
+| **1-Click Pre-Filled Demo (Apify Store)** | **0 sec** | Ships with a built-in 5-row Etsy Monthly Statement CSV — click **Start** for instant IRS Schedule C buckets, Offsite Ads 12%/15% audit & duplicate removal | **~$0.035/run** (covered ~140x by Apify's free `$5/mo` credit) | [Run Pre-Filled Etsy Demo](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp?utm_source=github&utm_medium=readme&utm_campaign=zero_config_sync) |
+| **Full Production Batch / Standby MCP** | **Paste CSV or `/mcp`** | Up to 2,500 rows/run, QuickBooks/Xero/Wave export, Claude/Cursor/n8n Standby MCP | **$0.01–$0.015/call** (Pay-Per-Event) | [Open Apify MCP Server](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp?utm_source=github&utm_medium=readme&utm_campaign=zero_config_sync) |
+
 ## Free Local MIT Kit vs. Hosted Apify Cloud MCP (Pricing Comparison)
 
 | Capability | Free Local MIT Kit (This Repo) | Hosted Apify Cloud MCP (Pay-Per-Event) |
