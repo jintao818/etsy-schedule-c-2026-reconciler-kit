@@ -1,5 +1,7 @@
 # Etsy 2026 Schedule C Bookkeeping & Offsite Ads Profit-Bleed Kit (MIT)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jintao818-etsy-schedule-c-2026-reconciler-kit-0dd99563/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jintao818-etsy-schedule-c-2026-reconciler-kit-0dd99563)
+
 > **Diagnostic-First Positioning (Free Sample Audit -> Paid Complete Remediation & Automation):** This MIT starter diagnoses Offsite Ads margin bleed on sample exports. For full-year bookkeeping automation, offline audit packs (**$29**), or **48h async Etsy/Shopify -> QuickBooks/n8n automation ($149, zero calls)**, upgrade via [Apify Production MCP](https://apify.com/jintao/etsy-csv-schedule-c-reconciler-mcp?utm_source=github&utm_medium=readme&utm_campaign=diagnostic_paywall) or [Contra ($149 Async)](https://contra.com/w/w_wa_m1lqs6cs?utm_source=github&utm_medium=readme&utm_campaign=diagnostic_paywall).
 
 
